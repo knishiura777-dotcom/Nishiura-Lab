@@ -9,6 +9,11 @@ browser-based experiments:
 
 https://knishiura777-dotcom.github.io/Nishiura-Lab/experiments.html
 
+## 公開ファイルとアプリ
+
+- [Nishiura Lab 公開ファイル一覧](https://knishiura777-dotcom.github.io/Nishiura-Lab/)
+- [Web App Library（授業・研究アプリと学生作品）](https://knishiura777-dotcom.github.io/d/)
+
 ---
 
 ## Archive

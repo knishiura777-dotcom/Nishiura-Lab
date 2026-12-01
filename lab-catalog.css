@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  --ink: #182b2a;
+  --muted: #465f5b;
+  --paper: #f2f7f5;
+  --white: #fff;
+  --line: #cbdbd7;
+  --accent: #065d53;
+  --deep: #123934;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Meiryo", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:focus-visible, input:focus-visible { outline: 3px solid #b15514; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(72rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.skip { position: absolute; padding: .65rem; background: var(--white); transform: translateY(-160%); z-index: 1; }
+.skip:focus { transform: translateY(0); }
+.masthead { border-bottom: 1px solid var(--line); background: var(--white); }
+.masthead-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; padding-block: .9rem; }
+.brand { font-weight: 750; }
+.brand span { margin-inline-start: .6rem; color: var(--muted); font-size: .875rem; font-weight: 550; }
+.masthead a { font-size: .9375rem; font-weight: 650; }
+.intro { display: grid; grid-template-columns: 1.55fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; padding-block: clamp(2rem, 6vw, 4.5rem); }
+h1 { font-size: clamp(2.05rem, 5.8vw, 4rem); font-weight: 770; letter-spacing: -.05em; line-height: 1.12; }
+.intro p { margin-block: 1rem 1.25rem; color: var(--muted); }
+.library { padding: clamp(1.25rem, 3vw, 2rem); background: var(--deep); color: var(--white); border-radius: 1rem; }
+.library h2 { font-size: clamp(1.45rem, 4vw, 2rem); line-height: 1.2; }
+.library p { margin-block: .65rem 1.1rem; color: #deede8; }
+.button { display: inline-block; max-width: 100%; padding: .57rem .85rem; border: 1px solid transparent; border-radius: .45rem; background: #daefbd; color: #17332a; text-decoration: none; font-weight: 700; }
+.button:hover { background: #eff9df; text-decoration: underline; }
+.experiment-link { border-color: var(--line); background: var(--white); color: var(--accent); }
+.experiment-link:hover { background: #e6f1ed; }
+.list-heading { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 1rem; }
+.list-heading h2, .references h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); line-height: 1.35; }
+.search { display: grid; gap: .15rem; width: min(100%, 19rem); }
+.search label { color: var(--muted); font-size: .875rem; font-weight: 650; }
+.search input { width: 100%; padding: .52rem .68rem; border: 1px solid #809a94; border-radius: .4rem; background: var(--white); color: var(--ink); font: inherit; }
+.categories { display: flex; flex-wrap: wrap; gap: .5rem .9rem; margin-block: 1.15rem .7rem; }
+.categories a { font-size: .9375rem; font-weight: 650; }
+.results { margin-bottom: .7rem; color: var(--muted); font-size: .875rem; }
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.group { border: 1px solid var(--line); border-radius: .75rem; overflow: hidden; background: var(--white); scroll-margin-top: .75rem; }
+.group h3 { padding: .8rem 1rem; border-bottom: 1px solid var(--line); background: #e6f1ed; font-size: 1.05rem; }
+.group ul, .references ul { list-style: none; padding: 0; margin: 0; }
+.group li + li { border-top: 1px solid #e4ece9; }
+.group a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; padding: .65rem 1rem; font-weight: 650; }
+.group a:hover { background: #f3f8f6; }
+.group a:focus-visible { outline-offset: -4px; }
+.filename { color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; font-weight: 400; }
+.references { margin-block: 2.4rem 1.8rem; }
+.references ul { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; padding-top: .65rem; }
+.footer { padding-block: .8rem 1.45rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+@media (max-width: 48rem) {
+  .wrap { width: calc(100% - 1.6rem); }
+  .intro, .groups { grid-template-columns: 1fr; }
+  .intro { gap: 1.3rem; }
+}
+@media (max-width: 26rem) {
+  .brand span { display: none; }
+  .group a { display: grid; }
+}
