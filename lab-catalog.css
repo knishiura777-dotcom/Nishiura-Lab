@@ -62,3 +62,31 @@ h1 { font-size: clamp(2.05rem, 5.8vw, 4rem); font-weight: 770; letter-spacing: -
   .brand span { display: none; }
   .group a { display: grid; }
 }
+
+.site-nav { display: flex; flex-wrap: wrap; column-gap: 1rem; row-gap: .2rem; }
+.site-nav a { padding-block: .15rem; }
+.intro .affiliation { margin: 0 0 .6rem; font-size: .9375rem; font-weight: 700; }
+.lab-section { margin-block: 2.5rem 1.8rem; padding-top: 1.35rem; border-top: 1px solid var(--line); scroll-margin-top: .85rem; }
+.lab-section h2 { margin-bottom: .55rem; font-size: clamp(1.4rem, 3.5vw, 1.9rem); line-height: 1.35; }
+.section-intro { color: var(--muted); }
+.research-areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; margin-block: 1rem; }
+.research-areas li, .project { background: var(--white); border: 1px solid var(--line); border-radius: .75rem; padding: 1rem; }
+.research-areas h3 { font-size: 1.05rem; }
+.research-areas p, .project h3 + p { margin-block: .45rem; }
+.project-label { color: var(--accent); font-size: .9375rem; font-weight: 700; margin-bottom: .3rem; }
+.project-facts { display: flex; flex-wrap: wrap; gap: .5rem 1.9rem; margin-block: .8rem; }
+.project-facts dt { font-size: .875rem; color: var(--muted); }
+.project-facts dd { margin-inline-start: 0; font-weight: 650; }
+.inline-links { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding: 0; margin: .65rem 0 0; }
+.profile-name { margin-bottom: .3rem; font-size: 1.15rem; }
+.profile-name span { color: var(--muted); margin-inline-start: .25rem; font-size: .95rem; }
+.publications { max-width: 54rem; padding: 0; margin: 0 0 .65rem; list-style: none; }
+.publications li { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: .4rem; border-bottom: 1px solid var(--line); padding-block: .55rem; }
+.publications li > span, .publications small { color: var(--muted); }
+.publications small { display: block; font-size: .875rem; }
+.contact p + p, .contact address { margin-top: .5rem; }
+.contact address { font-style: normal; }
+.footer { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+@media (max-width: 48rem) {
+  .research-areas { grid-template-columns: 1fr; gap: .6rem; }
+}

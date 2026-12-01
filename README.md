@@ -1,18 +1,12 @@
-# Nishiura Lab — Web Psychology Experiments
+# 西浦研究室 — Nishiura Lab
 
-The official Nishiura Lab website has moved to:
+西浦研究室の研究、業績、連絡先、公開ファイルは、GitHub Pagesのトップに掲載しています。
 
-https://nishiura-lab.workspace-370172.chatgpt.site/
-
-This repository now hosts the open Web Psychology Experiment Platform and its
-browser-based experiments:
-
-https://knishiura777-dotcom.github.io/Nishiura-Lab/experiments.html
-
-## 公開ファイルとアプリ
-
-- [Nishiura Lab 公開ファイル一覧](https://knishiura777-dotcom.github.io/Nishiura-Lab/)
+- [西浦研究室トップ](https://knishiura777-dotcom.github.io/Nishiura-Lab/index.html)
+- [Web心理学実験プラットフォーム](https://knishiura777-dotcom.github.io/Nishiura-Lab/experiments.html)
 - [Web App Library（授業・研究アプリと学生作品）](https://knishiura777-dotcom.github.io/d/)
+
+トップページの内容と公開ファイル一覧は、リポジトリ直下の `index.html` を更新します。
 
 ---
 

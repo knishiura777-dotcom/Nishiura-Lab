@@ -3,25 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>公開ファイル一覧 | 西浦研究室</title>
-  <meta name="description" content="西浦研究室が公開しているWeb心理学実験、授業教材、シミュレーション、測定ツールの一覧です。">
-  <link rel="canonical" href="https://knishiura777-dotcom.github.io/Nishiura-Lab/">
+  <title>西浦研究室 | 宮城学院女子大学</title>
+  <meta name="description" content="宮城学院女子大学 西浦研究室の研究、業績、連絡先、Web心理学実験、授業教材の公開サイトです。">
+  <link rel="canonical" href="https://knishiura777-dotcom.github.io/Nishiura-Lab/index.html">
   <link rel="stylesheet" href="./lab-catalog.css">
   <script src="./lab-catalog.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#files">ファイル一覧へ移動</a>
+  <a class="skip" href="#main">本文へ移動</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <span class="brand">西浦研究室 <span lang="en">Nishiura Lab</span></span>
-      <a href="https://nishiura-lab.workspace-370172.chatgpt.site/">研究室公式サイト</a>
+      <span class="brand">Nishiura Lab</span>
+      <nav class="site-nav" aria-label="サイト内ナビゲーション">
+        <a href="#files">公開ファイル</a><a href="#research">研究</a><a href="#profile">研究者</a>
+        <a href="#publications">研究成果</a><a href="#contact">お問い合わせ</a>
+      </nav>
     </div>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="main">
     <section class="intro" aria-labelledby="page-title">
       <div>
-        <h1 id="page-title">公開ファイル一覧</h1>
-        <p>西浦研究室のWeb心理学実験、授業教材、測定ツールをブラウザで開けます。</p>
+        <p class="affiliation">宮城学院女子大学 教育学部</p>
+        <h1 id="page-title">西浦研究室</h1>
+        <p>心理学を基盤に、学び・創造性・ウェルビーイングを研究しています。授業や研究で使える実験と教材を公開しています。</p>
         <a class="button experiment-link" href="./experiments.html">Web心理学実験プラットフォーム</a>
       </div>
       <aside class="library" aria-labelledby="library-title">
@@ -32,7 +36,7 @@
     </section>
     <section id="files" aria-labelledby="files-title">
       <div class="list-heading">
-        <h2 id="files-title">実験・教材・ツール</h2>
+        <h2 id="files-title">公開ファイル一覧</h2>
         <div class="search" id="catalog-search" hidden>
           <label for="file-search">ファイルを検索</label>
           <input id="file-search" type="search" placeholder="タイトルまたはファイル名">
@@ -106,12 +110,55 @@
         <li><a href="./students.html">学生作品ギャラリー</a></li>
         <li><a href="./web-app-library.html">Web App Library 授業・研究アプリ（旧カタログ）</a></li>
         <li><a href="./Index.html">Web App Library（旧版）</a></li>
-        <li><a href="https://github.com/knishiura777-dotcom/Nishiura-Lab/blob/main/MindQuest_Ver3_0_README.md">思考の迷宮の利用案内</a></li>
+        <li><a href="./MindQuest_Ver3_0_README.md" download>思考の迷宮の利用案内（Markdown）</a></li>
         <li><a href="https://github.com/knishiura777-dotcom/Nishiura-Lab">GitHubリポジトリ・README</a></li>
-        <li><a href="https://github.com/knishiura777-dotcom/Nishiura-Lab/blob/main/LICENSE">ライセンス</a></li>
+        <li><a href="./LICENSE" download>ライセンス</a></li>
       </ul>
     </section>
+    <section class="lab-section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">研究</h2>
+      <p class="section-intro">心理学で人の学びや行動を捉え、教育・保育の現場で使える教材や評価方法を開発しています。</p>
+      <ul class="research-areas">
+        <li><h3>Web心理学実験</h3><p>ブラウザ上で注意・記憶・意思決定などを測定できる実験を、授業と研究に公開しています。</p><a href="./experiments.html">実験プラットフォーム</a></li>
+        <li><h3>創造性と学習</h3><p>認知、身体活動、自然環境、AIが、創造性と学びにどう関わるかを調べています。</p></li>
+        <li><h3>ウェルビーイング</h3><p>北欧の教育や保育に学び、心理指標と行動データを現場での支援に生かす方法を研究しています。</p></li>
+      </ul>
+      <article class="project">
+        <p class="project-label">進行中の科研費研究</p>
+        <h3>保育現場における行動センシングから推定した革新的ウェルビーイング評価法の開発</h3>
+        <p>保護者・保育者による評価と園児の日常行動のデータを組み合わせ、保育の支援に活用できる評価方法を開発します。</p>
+        <dl class="project-facts">
+          <div><dt>研究種目</dt><dd>基盤研究（B）</dd></div>
+          <div><dt>課題番号</dt><dd>25K00781</dd></div>
+          <div><dt>研究期間</dt><dd>2025〜2028年度</dd></div>
+        </dl>
+        <ul class="inline-links"><li><a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K00781/">KAKENの研究課題</a></li><li><a href="https://www.mgu.ac.jp/research/center/kaken/">大学の外部資金研究</a></li></ul>
+      </article>
+    </section>
+    <section class="lab-section" id="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title">研究者</h2>
+      <h3 class="profile-name">西浦 和樹 <span lang="en">Kazuki Nishiura</span></h3>
+      <p>宮城学院女子大学 教育学部 教授。専門は教育心理学、健康心理学、教育工学です。スウェーデンの教育やウェルビーイングの知見を取り入れ、学びの環境を研究しています。</p>
+      <ul class="inline-links"><li><a href="https://www.mgu.ac.jp/professor/%E8%A5%BF%E6%B5%A6-%E5%92%8C%E6%A8%B9/">大学の教員紹介</a></li><li><a href="https://researchmap.jp/read0063225">researchmap</a></li></ul>
+    </section>
+    <section class="lab-section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">主な研究成果</h2>
+      <ul class="publications">
+        <li><span>2023</span><div>保育者養成における防災教育プログラム開発と教育評価に関する研究<small>宮城学院女子大学発達科学研究 23, 73–79 ／ <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-19K02592/">関連するKAKEN研究課題</a></small></div></li>
+        <li><span>2022</span><div>脳と学習―未来の学校に必要な知識<small>編訳</small></div></li>
+        <li><span>2021</span><div>森のこども園の誕生、現在、そして未来<small>共著</small></div></li>
+        <li><span>2016</span><div>北欧スウェーデン発 森の教室<small>共訳</small></div></li>
+        <li><span>1998</span><div>高速度継時呈示事態における注意資源の消費とモニタリングに関する研究<small>単著論文</small></div></li>
+      </ul>
+      <p><a href="https://researchmap.jp/read0063225">researchmapで業績を見る</a></p>
+    </section>
+    <section class="lab-section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">お問い合わせ</h2>
+      <p>共同研究、教育・保育現場との連携、大学院進学のご相談はメールでお問い合わせください。</p>
+      <p><a href="mailto:nishiura@mgu.ac.jp">nishiura@mgu.ac.jp</a></p>
+      <address>宮城学院女子大学 西浦研究室<br>〒981-8557 仙台市青葉区桜ケ丘9丁目1-1</address>
+    </section>
   </main>
-  <footer class="wrap footer">西浦研究室</footer>
+  <footer class="wrap footer"><span>西浦研究室</span><a href="https://www.mgu.ac.jp/">宮城学院女子大学</a></footer>
 </body>
 </html>
